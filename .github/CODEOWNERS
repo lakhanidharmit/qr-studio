@@ -1,0 +1,29 @@
+﻿# CODEOWNERS -- Require repo-owner approval for sensitive paths
+
+#
+
+# Any PR touching these files requires approval from @lakhanidharmit
+
+# before it can be merged (enforced via branch protection).
+
+#
+
+# Docs: https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-code-owners
+
+# CI/CD workflows -- prevents backdooring the build pipeline
+
+/.github/ @lakhanidharmit
+/.github/workflows/ @lakhanidharmit
+
+# CODEOWNERS itself -- prevents someone removing these protections
+
+/.github/CODEOWNERS @lakhanidharmit
+
+# Dependency manifests -- prevents supply-chain attacks via injected packages
+
+/package.json @lakhanidharmit
+/yarn.lock @lakhanidharmit
+
+# Extension manifest -- controls permissions and add-on identity
+
+/public/manifest.json @lakhanidharmit

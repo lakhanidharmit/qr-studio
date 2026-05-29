@@ -1,0 +1,30 @@
+{
+  "name": "QR Studio",
+  "version": "1.1.0",
+  "manifest_version": 3,
+  "description": "Generate clean QR codes, export PNGs, copy QR images, and scan QR codes from visible pages or clipboard images.",
+  "icons": {
+    "16": "images/icon-16.png",
+    "32": "images/icon-32.png",
+    "48": "images/icon-48.png",
+    "64": "images/icon-64.png",
+    "128": "images/icon-128.png"
+  },
+  "action": {
+    "default_icon": {
+      "16": "images/icon-16.png",
+      "32": "images/icon-32.png",
+      "64": "images/icon-64.png"
+    },
+    "default_title": "QR Studio",
+    "default_popup": "index.html"
+  },
+  "permissions": ["activeTab", "clipboardRead", "clipboardWrite", "scripting", "tabs"],
+  "host_permissions": ["<all_urls>"],
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "qr-studio@dharmit.me",
+      "strict_min_version": "109.0"
+    }
+  }
+}

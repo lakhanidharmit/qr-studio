@@ -1,0 +1,6 @@
+dist/
+dist-firefox/
+dist-chrome/
+node_modules/
+*.zip
+.archive-source/
